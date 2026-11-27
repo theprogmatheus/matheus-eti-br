@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matheus Aguiar, desenvolvedor de software em Jataí-GO</title>
+  <meta name="description" content="Portfólio de Matheus Aguiar: desenvolvedor de software, estudante de Inteligência Artificial na UFJ e estagiário na Prefeitura de Jataí. Projetos, experiência e contato.">
+  <link rel="canonical" href="https://matheus.eti.br/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://matheus.eti.br/">
+  <meta property="og:title" content="Matheus Aguiar, desenvolvedor de software">
+  <meta property="og:description" content="Projetos, experiência e contato.">
+  <meta property="og:image" content="https://matheus.eti.br/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#101A4E">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matheus Aguiar Dos Santos Ferreira",
+    "alternateName": "Matheus Aguiar",
+    "jobTitle": "Desenvolvedor de software",
+    "url": "https://matheus.eti.br/",
+    "image": "https://matheus.eti.br/assets/img/matheus.jpg",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jataí", "addressRegion": "GO", "addressCountry": "BR" },
+    "sameAs": [
+      "https://github.com/theprogmatheus",
+      "https://www.linkedin.com/in/theprogmatheus"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#projetos">Pular para o conteúdo</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#universidade">Universidade</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="intro">
+        <div>
+          <h1>Matheus Aguiar</h1>
+          <p class="role">Desenvolvedor de software em Jataí, Goiás</p>
+          <p class="about">Trabalho com backend, sistemas web e infraestrutura. Curso Inteligência Artificial na Universidade Federal de Jataí e faço estágio na Prefeitura de Jataí.</p>
+          <ul class="links">
+            <li><a class="button" href="#projetos">Ver projetos</a></li>
+            <li><a href="https://github.com/theprogmatheus" rel="me">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/theprogmatheus" rel="me">LinkedIn</a></li>
+            <li><a href="mailto:ferreira.matheus@discente.ufj.edu.br">E-mail</a></li>
+          </ul>
+        </div>
+        <img class="portrait" src="/assets/img/matheus.jpg"
+             srcset="/assets/img/matheus-360.jpg 360w, /assets/img/matheus.jpg 620w"
+             sizes="(max-width: 760px) 168px, 320px"
+             width="620" height="775" alt="Foto de Matheus Aguiar">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projetos" class="wrap section" aria-labelledby="h-projetos">
+      <h2 id="h-projetos">Projetos</h2>
+      <div>
+        <article class="feature">
+          <h3>TheProg Editor</h3>
+          <p>Ambiente de programação que roda no navegador. Compila e executa C, C++, Python, JavaScript e TypeScript com WebAssembly (Clang, Pyodide e esbuild-wasm) e tem suporte off-line como aplicativo web instalável (PWA).</p>
+          <p class="stack">Alpine.js, isolamento COOP/COEP, Nginx, Docker, Coolify e GitHub Actions</p>
+          <p><a class="action" href="https://matheus.eti.br/theprog-editor/">Abrir o editor</a></p>
+          <figure>
+            <a href="https://matheus.eti.br/theprog-editor/" tabindex="-1" aria-hidden="true">
+              <picture>
+                <source media="(max-width: 620px)" srcset="/assets/img/theprog-editor-mobile.png" width="520" height="558">
+                <img src="/assets/img/theprog-editor.png" width="1120" height="700" loading="lazy" alt="">
+              </picture>
+            </a>
+            <figcaption>Um programa em C compilado e executado dentro do navegador.</figcaption>
+          </figure>
+        </article>
+
+        <ul class="rows">
+          <li>
+            <h3>War Clássico</h3>
+            <div>
+              <p>Adaptação digital do jogo de estratégia War, com um mapa próprio de 42 territórios de Jataí.</p>
+              <p class="stack">TypeScript, PixiJS v8 e deploy automatizado com Coolify</p>
+              <p><a class="action" href="https://war.matheus.eti.br/">Abrir o jogo</a> <span class="note">pede login com Google</span></p>
+            </div>
+          </li>
+          <li>
+            <h3>CraftLib</h3>
+            <div>
+              <p>Biblioteca Java de código aberto que baixa de repositórios Maven e carrega, em tempo de execução, as dependências de plugins Bukkit e Paper.</p>
+              <p class="stack">Java, Maven e carregamento dinâmico de classes</p>
+              <p><a class="action" href="https://github.com/theprogmatheus/craftlib">Ver o código no GitHub</a></p>
+            </div>
+          </li>
+          <li>
+            <h3>Nexus</h3>
+            <div>
+              <p>Provedor de identidade com login único (SSO). Em desenvolvimento.</p>
+              <p class="stack">Java, Spring Boot, Spring Authorization Server e PostgreSQL</p>
+            </div>
+          </li>
+          <li>
+            <h3>Outros sistemas em Java</h3>
+            <div>
+              <p>Um buffer de gravação assíncrono e seguro para concorrência, que reduz gargalos de escrita no banco de dados, e o TheProtectionTotem, sistema de proteção de áreas que usa uma árvore KD tridimensional para consultas espaciais em tempo real.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experiencia" class="wrap section" aria-labelledby="h-experiencia">
+      <h2 id="h-experiencia">Experiência</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Desde maio de 2026</p>
+          <div>
+            <h3>Estagiário na Prefeitura de Jataí</h3>
+            <p class="place">Diretoria de Modernização da Gestão</p>
+            <ul>
+              <li>Desenvolvimento e manutenção de sistemas web da administração municipal, com PHP e MySQL.</li>
+              <li>Organização do código em camadas (Controller, Service e Repository) em sistema já existente, com controle de migrações e otimização de consultas, sem precisar reescrevê-lo.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2016 a 2025</p>
+          <div>
+            <h3>Desenvolvedor independente</h3>
+            <p class="place">Principalmente backend em Java</p>
+            <ul>
+              <li>Sistemas, bibliotecas e plugins para servidores de jogos multiplayer com muitos acessos simultâneos (Bukkit, Spigot e PaperMC).</li>
+              <li>Integrações com lojas web e bancos de dados, usando HikariCP, ProtocolLib, Maven e Gradle.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="universidade" class="wrap section" aria-labelledby="h-universidade">
+      <h2 id="h-universidade">Universidade</h2>
+      <div>
+        <h3>Bacharelado em Inteligência Artificial, UFJ</h3>
+        <p>De 2026 a 2030 (conclusão prevista), com média geral 9,60. Antes, cursei um ano de Ciência da Computação na mesma universidade.</p>
+
+        <h3>Monitoria e representação</h3>
+        <p>Monitor bolsista de Algoritmos e Programação I (2026.1) e II (2026.2), aprovado em 1º lugar nas duas seleções. Na primeira disciplina, atendi 53 estudantes.</p>
+        <p>Desde novembro de 2026, sou o representante discente eleito do curso no Colegiado do Instituto de Ciências Exatas e Tecnológicas.</p>
+
+        <h3>Apresentação no XI CONEPE</h3>
+        <p>Fui autor principal e apresentador do trabalho “Do Problema ao Código: Como Desenvolver Habilidades Algorítmicas na Era da Inteligência Artificial?”, em coautoria com a professora orientadora e outro monitor.</p>
+        <figure>
+          <img src="/assets/img/conepe.jpg" width="785" height="583" loading="lazy" alt="Matheus apresenta o trabalho em uma sala, ao lado da projeção com o título.">
+          <figcaption>Congresso de Ensino, Pesquisa e Extensão da UFJ, outubro de 2026.</figcaption>
+        </figure>
+
+        <h3>Maratonas de programação</h3>
+        <table>
+          <thead class="sr"><tr><th scope="col">Competição</th><th scope="col">Colocação</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">SECOMP &amp; UFJ TechWeek 2026, em equipe</th><td>2º lugar</td></tr>
+            <tr><th scope="row">Maratona de Programação SECOMP 2025</th><td>2º lugar</td></tr>
+            <tr><th scope="row">Abóbora Contest 2025, em Rio Verde</th><td>3º lugar</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Extensão</h3>
+        <p>Participo de um projeto de modernização digital de lares de idosos da cidade, com sites e chatbots.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="h-tecnologias">
+      <h2 id="h-tecnologias">Tecnologias</h2>
+      <dl>
+        <div><dt>Linguagens</dt><dd>Java, PHP, C, C++, Python, TypeScript, JavaScript e SQL</dd></div>
+        <div><dt>Backend e web</dt><dd>Spring Boot, Spring Authorization Server, Node.js, React, Next.js e Alpine.js</dd></div>
+        <div><dt>Dados e IA</dt><dd>MySQL, MariaDB, PostgreSQL, Hugging Face Transformers e ONNX Runtime</dd></div>
+        <div><dt>Infraestrutura</dt><dd>Linux, Docker, Nginx, Coolify, Cloudflare, Git e GitHub Actions, com servidor VPS próprio</dd></div>
+        <div><dt>Idiomas</dt><dd>Português nativo e inglês intermediário em leitura e escrita técnica</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contato" class="contact">
+    <div class="wrap">
+      <h2>Contato</h2>
+      <p>Para falar sobre trabalho ou projetos, escreva para:</p>
+      <p class="mail"><a href="mailto:ferreira.matheus@discente.ufj.edu.br">ferreira.matheus@discente.ufj.edu.br</a></p>
+      <ul class="links">
+        <li><a href="https://github.com/theprogmatheus" rel="me">github.com/theprogmatheus</a></li>
+        <li><a href="https://www.linkedin.com/in/theprogmatheus" rel="me">linkedin.com/in/theprogmatheus</a></li>
+      </ul>
+      <p class="sign">Matheus Aguiar Dos Santos Ferreira, Jataí, GO</p>
+    </div>
+  </footer>
+</body>
+</html>
